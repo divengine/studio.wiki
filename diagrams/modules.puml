@@ -1,0 +1,43 @@
+@startuml
+skinparam backgroundColor transparent
+skinparam defaultFontName Verdana
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam component {
+  BackgroundColor #ffffff
+  BorderColor #14254a
+}
+skinparam ArrowColor #5b7bb8
+package "Drupal 11 core" as core #f4f6fa {
+  [Content moderation\n& workflows] as cm
+  [Entity API · Views\nFields · Files] as api
+}
+package "Divengine Studio" #eef2fb {
+  [divengine_core\nshared UI components,\nsequences, permissions] as dcore
+  [divengine_artifact\nartifacts & types] as art
+  [divengine_knowledge\nknowledge taxonomies] as kn
+  [divengine_traceability\ntrace links & types] as tr
+  [divengine_modeler\ndiagram platform] as mod
+  [divengine_modeler_bpmn] as bpmn
+  [divengine_modeler_uml] as uml
+  [divengine_diagram_embed\ndiagrams in text] as emb
+  [divengine_process\nUnified Process] as up
+  [divengine_qa\ntest management] as qa
+  [divengine_mcp\n(optional)] as mcp
+  [divengine_studio_theme] as theme
+}
+art --> dcore
+kn --> art
+tr --> dcore
+mod --> dcore
+bpmn --> mod
+uml --> mod
+emb --> mod
+up --> art
+up --> tr
+qa --> up
+qa --> tr
+art --> cm
+up --> api
+mcp ..> up : reads via\nJSON:API
+@enduml

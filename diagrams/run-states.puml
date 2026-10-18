@@ -1,0 +1,20 @@
+@startuml
+skinparam backgroundColor transparent
+skinparam defaultFontName Verdana
+skinparam shadowing false
+skinparam state {
+  BackgroundColor #ffffff
+  BorderColor #14254a
+  ArrowColor #14254a
+}
+[*] --> Draft : created\n(snapshot of Ready cases)
+Draft --> InProgress : Start Run
+InProgress --> Completed : last result recorded\n(automatic) or Complete
+InProgress --> Draft : Reset to Draft\n(nothing recorded yet)
+Completed --> InProgress : Reopen\n(QA Manager, with reason)
+Draft --> Cancelled : Cancel
+InProgress --> Cancelled : Cancel
+Completed : historical evidence
+Cancelled : terminal
+state "In Progress" as InProgress
+@enduml

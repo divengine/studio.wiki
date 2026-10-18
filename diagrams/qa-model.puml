@@ -1,0 +1,63 @@
+@startuml
+skinparam backgroundColor transparent
+skinparam defaultFontName Verdana
+skinparam shadowing false
+skinparam class {
+  BackgroundColor #ffffff
+  BorderColor #14254a
+  ArrowColor #14254a
+}
+hide methods
+hide circle
+class Development
+class "Test Plan" as TP {
+  code TP-
+  state: Draft/Active/Closed
+  environment, stage
+}
+class "Test Suite" as TS {
+  code TS-
+}
+class "Test Case" as TC {
+  code TC-
+  state: Draft/Ready/Obsolete
+  last result
+}
+class "Test Step" as ST {
+  action
+  expected result
+  optional?
+}
+class "Test Run" as RUN {
+  code RUN-
+  tester
+  state
+}
+class "Execution" as EX {
+  frozen copy of the case
+  result
+}
+class "Step Result" as SR {
+  frozen copy of the step
+  result, evidence
+}
+class "Result Correction" as CO {
+  old → new
+  reason · immutable
+}
+class "QA Issue" as QI {
+  code QI-
+  priority, state
+}
+Development "1" *-- "*" TP
+TP "1" *-- "*" TS
+TS "1" *-- "*" TS : child suites
+TS "1" *-- "*" TC
+TC "1" *-- "*" ST
+TP "1" *-- "*" RUN
+RUN "1" *-- "*" EX
+EX "1" *-- "*" SR
+EX "1" o-- "*" CO
+EX "*" -- "*" QI : linked
+EX ..> TC : snapshot of
+@enduml
