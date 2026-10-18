@@ -1,0 +1,44 @@
+@startuml
+skinparam backgroundColor transparent
+skinparam defaultFontName Verdana
+skinparam shadowing false
+skinparam class {
+  BackgroundColor #ffffff
+  BorderColor #335999
+  ArrowColor #335999
+}
+hide methods
+hide circle
+class "Project" as P {
+  key: BILL
+  name, status, dates
+  manager, members
+}
+class "Task" as T {
+  code: BILL-0001
+  type, stage, priority
+  assignees, tags
+  deadline, estimate
+}
+class "Stage" as S {
+  To Do, In Progress…
+  category: not started /
+  in progress / done / cancelled
+}
+class "Task type" as TT {
+  Epic, Feature, Story,
+  Task, Bug
+}
+class "Comment" as C
+class "Diagram / Artifact" as D
+P "0..1" -- "*" P : parent of >
+P "1" *-- "*" T
+T "0..1" -- "*" T : parent of >
+T "*" .. "*" T : relates to · blocks · duplicates\n(traces)
+T --> S
+T --> TT
+P "*" --> "*" S : board columns
+T "1" *-- "*" C
+D .. T : traces
+D .. P : traces
+@enduml
