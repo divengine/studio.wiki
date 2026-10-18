@@ -38,6 +38,7 @@ package "Divengine Studio" #eef2fb {
   [divengine_process\nUnified Process] as up
   [divengine_qa\ntest management] as qa
   [divengine_project\nprojects & tasks] as prj
+  [divengine_timesheet\ntimesheets] as ts
   [divengine_mcp\n(optional)] as mcp
   [divengine_studio_theme] as theme
 }
@@ -54,6 +55,7 @@ qa --> up
 qa --> tr
 prj --> tr
 prj --> dcore
+ts --> prj
 art --> cm
 up --> api
 mcp ..> up : reads via\nJSON:API
@@ -74,6 +76,7 @@ mcp ..> up : reads via\nJSON:API
 | `divengine_process` | The Unified Process: Developments, phases, iterations, milestones, activities, change requests, baselines, development cases, readiness. |
 | `divengine_qa` | Test management and the verification bridge to the Unified Process. |
 | `divengine_project` | Project management: projects, subprojects, tasks, subtasks, stages, task types, boards; related tasks as traces; comments. |
+| `divengine_timesheet` | Timesheet entries, allocated vs spent time, timer, weekly grid, reports. |
 | `divengine_mcp` | Optional: service account and token for the MCP server. |
 | `divengine_studio_theme` | The workspace theme (Divengine blue `#335999`, Verdana, the `[[]]` mark). Gin stays as admin theme. |
 

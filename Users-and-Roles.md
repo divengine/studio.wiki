@@ -31,7 +31,7 @@ So to give Alice access to the *Billing platform*, you give her a role (say, *Co
 | **QA Tester** | Testers | Execute assigned runs, record results and evidence, report QA issues. Sees only their own runs. |
 | **QA Lead** | Test leads | Design plans, create and assign runs, dashboard and reports, link tests to requirements. |
 | **QA Manager** | Head of QA | Everything a lead can do, plus QA configuration, reopening runs and deleting QA records. |
-| **Project Manager** | Team leads | Create projects and subprojects, edit any project they see. |
+| **Project Manager** | Team leads | Create projects and subprojects, edit any project they see, see everyone's timesheets on them. |
 | **Administrator** | Site admins | Everything. |
 
 ![Roles](images/screens/roles.png)
@@ -52,6 +52,8 @@ You can give someone *Content editor* and *QA Lead* at the same time; roles add 
 | Use projects | See your projects and work on their tasks. |
 | Manage projects | Create projects; edit and delete any project you see. |
 | Administer projects | See every project; edit stages and task types. |
+| Log time | Record your own timesheet entries. |
+| Manage timesheets | See and correct everyone's entries on the projects you see; filter the report by person. |
 | Use test management | Read QA. |
 | Execute tests | Tester actions. |
 | Manage test management | Lead actions. |

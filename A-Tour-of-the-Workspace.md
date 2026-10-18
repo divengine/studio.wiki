@@ -16,9 +16,11 @@ Let's take a walk around. Studio has two faces:
 |---|---|
 | **My work** | Your open activities, the iterations in progress and the change requests waiting for a decision. Your daily home page. |
 | **My tasks** | The open tasks assigned to you, overdue ones first, and the ones you reported. |
+| **My timesheets** | Your week of time, task by task, in a grid. |
 | **My test runs** | The test runs assigned to you, and the QA issues assigned to you. Testers live here. |
 | **Developments** | The projects (we call them *Developments*) you're part of. |
 | **Projects** | Your projects and subprojects, as a tree, each with its board. |
+| **Timesheet report** | Time over a period, by person, project or task. |
 | **QA dashboard** | Numbers, charts and gaps across all test activity (QA Leads and Managers). |
 | **Quality** | Every test plan you can see. |
 | **QA issues** | Bugs found by testing, open ones first. |

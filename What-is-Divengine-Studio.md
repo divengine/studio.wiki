@@ -56,6 +56,7 @@ mindmap
       Tasks & subtasks
       Kanban boards
       Comments
+      Timesheets
     Test management
       Plans, suites, cases
       Runs & results

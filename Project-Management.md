@@ -111,7 +111,7 @@ BILL-42" and be understood.
 | **Assignees** | One person or several (pair work happens!). |
 | **Tags** | Free labels, created on the fly: *frontend*, *payer-api*, *quick-win*… |
 | **Start date, deadline** | Overdue tasks turn red everywhere. |
-| **Estimate** | Hours, if your team estimates. |
+| **Allocated time** | The hours you expect it to take; compared with the time logged in [Timesheets](Timesheets). |
 | **Parent task** | Makes it a subtask. |
 | **Description** | Rich text, with diagrams embedded if you want. |
 
@@ -181,6 +181,11 @@ flowchart LR
     B["BILL-0003<br/>Holidays bug"] -- blocks --> T
     C["CLAIM-0001<br/>Portal login"] -- relates to --> T
 ```
+
+## Time
+
+Every task has a **Time** section where people log the hours they spend, start a timer, and see
+allocated versus spent time. See [Timesheets](Timesheets).
 
 ## Comments
 

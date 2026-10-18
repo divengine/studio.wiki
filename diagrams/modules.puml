@@ -24,6 +24,7 @@ package "Divengine Studio" #eef2fb {
   [divengine_process\nUnified Process] as up
   [divengine_qa\ntest management] as qa
   [divengine_project\nprojects & tasks] as prj
+  [divengine_timesheet\ntimesheets] as ts
   [divengine_mcp\n(optional)] as mcp
   [divengine_studio_theme] as theme
 }
@@ -40,6 +41,7 @@ qa --> up
 qa --> tr
 prj --> tr
 prj --> dcore
+ts --> prj
 art --> cm
 up --> api
 mcp ..> up : reads via\nJSON:API

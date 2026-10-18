@@ -61,6 +61,9 @@ progress, done or cancelled.
 
 **Snapshot (test run)** — The frozen copy of the plan's Ready test cases taken when a run is created.
 
+**Timesheet entry** — Time someone spent on a project or task: date, description and hours.
+An *adjustment* entry corrects the total of a day in the weekly grid.
+
 **Task** — A unit of work in a project (`BILL-0001`): type, stage, priority, assignees, deadline,
 subtasks, related tasks and comments.
 
