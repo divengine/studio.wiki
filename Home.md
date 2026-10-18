@@ -32,6 +32,15 @@ ordinary PHP hosting and you own your data.
 | Give people the right access | [Users and roles](Users-and-Roles) |
 | Let an AI assistant read your project | [Connecting AI assistants (MCP)](Connecting-AI-Assistants) |
 
+## Reading this wiki
+
+Most diagrams here are [Mermaid](https://mermaid.js.org), which GitHub draws for you. Some pages
+also include **PlantUML** blocks. GitHub shows those as plain text, so we recommend installing the
+**[PlantUML for GitHub](https://chromewebstore.google.com/detail/plantuml-for-github/lbokhidfopkdehkmlmpaabacljoediic)**
+Chrome extension: it renders every `plantuml` block as a real diagram, right on the page. Really
+handy, and also great for your own repositories. Pre-rendered SVGs of the main PlantUML diagrams
+are included too, so nothing is lost without it.
+
 ## The big picture in one diagram
 
 ```mermaid

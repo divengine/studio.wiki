@@ -29,7 +29,7 @@ Everything runs in your browser. No diagram ever leaves your server to be render
 UML diagrams are written in PlantUML's friendly text syntax, with a live preview next to the
 editor. For example, the diagram above is just:
 
-```text
+```plantuml
 @startuml
 actor Clerk
 rectangle "Billing platform" {
@@ -43,6 +43,13 @@ UC1 .> UC2 : <<include>>
 ```
 
 Text-based diagrams are a joy to review: the revision history shows exactly which line changed.
+
+> 🧩 **Tip:** install the
+> [PlantUML for GitHub](https://chromewebstore.google.com/detail/plantuml-for-github/lbokhidfopkdehkmlmpaabacljoediic)
+> Chrome extension and the block above (and any `plantuml` block on GitHub, in wikis, READMEs,
+> issues and pull requests) turns into a rendered diagram. Perfect for sharing Studio diagrams
+> with people outside Studio: copy the source from the diagram's **Source** section, paste it into
+> a GitHub comment, done.
 
 ## Linking diagram elements to records
 
