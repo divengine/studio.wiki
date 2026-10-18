@@ -52,7 +52,7 @@ flowchart LR
     subgraph Know["📚 Knowledge"]
         A[Artifacts<br/>requirements · use cases · rules · decisions]
         D[Diagrams<br/>BPMN · UML]
-        KB[Knowledge base<br/>articles · [[CODE]] links]
+        KB["Knowledge base<br/>articles · #91;#91;CODE#93;#93; links"]
     end
     subgraph Plan["🗺️ Process"]
         P[Developments<br/>phases · iterations · milestones]

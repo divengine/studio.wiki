@@ -86,8 +86,8 @@ it.
 
 ```mermaid
 flowchart LR
-    KB["KB-0003<br/>Billing overview"] -- "[[REQ-0001]]" --> REQ["REQ-0001"]
-    T["BILL-0001 comment"] -- "[[REQ-0001]]" --> REQ
+    KB["KB-0003<br/>Billing overview"] -- "#91;#91;REQ-0001#93;#93;" --> REQ["REQ-0001"]
+    T["BILL-0001 comment"] -- "#91;#91;REQ-0001#93;#93;" --> REQ
     REQ -. shows .-> M["Mentioned in:<br/>KB-0003, BILL-0001"]
 ```
 

@@ -38,7 +38,7 @@ mindmap
       Knowledge & standards
     Knowledge base
       Articles in a tree
-      [[CODE]] links
+      Links by code
       Mentioned in
     Diagrams
       BPMN processes
