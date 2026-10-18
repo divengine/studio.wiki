@@ -1,1 +1,61 @@
-Welcome to the studio wiki!
+![Divengine Studio](images/art/banner.svg)
+
+# Welcome to Divengine Studio 👋
+
+Every software project produces a pile of knowledge: why we're building it, what it must do,
+how the pieces fit, what changed, and whether it actually works. Usually that knowledge is
+scattered across documents, tickets, whiteboard photos and people's heads. Six months later,
+nobody remembers why requirement 42 exists, which test proves it, or what broke when it changed.
+
+**Divengine Studio keeps all of that in one place, connected.** Requirements, use cases,
+business rules, diagrams, decisions, plans, change requests and test results live side by side,
+and every connection between them is an explicit, visible *trace*. You can always follow the
+thread: from a business goal down to the test that proves it, and back.
+
+Studio is free, open source and built on [Drupal 11](https://www.drupal.org), so it runs on any
+ordinary PHP hosting and you own your data.
+
+![The development overview](images/screens/development-overview.png)
+
+## Where to start
+
+| If you want to… | Read this |
+|---|---|
+| Understand what Studio is and who it's for | [What is Divengine Studio?](What-is-Divengine-Studio) |
+| Install it on your machine or server | [Installation](Installation) |
+| Get a feel for the screens | [A tour of the workspace](A-Tour-of-the-Workspace) |
+| Capture requirements, rules and decisions | [Artifacts](Artifacts) |
+| Connect things and see the impact of a change | [Traceability](Traceability) |
+| Draw BPMN processes and UML diagrams | [Diagrams](Diagrams) |
+| Run a project with phases, iterations and milestones | [The Unified Process](Unified-Process) |
+| Plan and run tests, report bugs | [Test management](Test-Management) |
+| Give people the right access | [Users and roles](Users-and-Roles) |
+| Let an AI assistant read your project | [Connecting AI assistants (MCP)](Connecting-AI-Assistants) |
+
+## The big picture in one diagram
+
+```mermaid
+flowchart LR
+    subgraph Know["📚 Knowledge"]
+        A[Artifacts<br/>requirements · use cases · rules · decisions]
+        D[Diagrams<br/>BPMN · UML]
+    end
+    subgraph Plan["🗺️ Process"]
+        P[Developments<br/>phases · iterations · milestones]
+        C[Change requests]
+        B[Baselines]
+    end
+    subgraph Prove["✅ Quality"]
+        T[Test plans & runs]
+        Q[QA issues]
+    end
+    A <-->|traces| D
+    A -->|belong to| P
+    C -->|impacts| A
+    B -->|freezes| A
+    T -->|verifies| A
+    T -->|finds| Q
+```
+
+> 💡 **The one idea to remember:** nothing in Studio is connected by guesswork. If two things
+> are related, someone said so with a trace, and anybody can see it, question it, and follow it.
