@@ -10,6 +10,78 @@ Studio includes a complete **manual test management** tool. It's designed around
 
 ![The test management model](images/diagrams/qa-model.svg)
 
+<details>
+<summary>PlantUML source (rendered live by the <a href="https://chromewebstore.google.com/detail/plantuml-for-github/lbokhidfopkdehkmlmpaabacljoediic">PlantUML for GitHub</a> extension)</summary>
+
+```plantuml
+@startuml
+skinparam backgroundColor transparent
+skinparam defaultFontName Verdana
+skinparam shadowing false
+skinparam class {
+  BackgroundColor #ffffff
+  BorderColor #14254a
+  ArrowColor #14254a
+}
+hide methods
+hide circle
+class Development
+class "Test Plan" as TP {
+  code TP-
+  state: Draft/Active/Closed
+  environment, stage
+}
+class "Test Suite" as TS {
+  code TS-
+}
+class "Test Case" as TC {
+  code TC-
+  state: Draft/Ready/Obsolete
+  last result
+}
+class "Test Step" as ST {
+  action
+  expected result
+  optional?
+}
+class "Test Run" as RUN {
+  code RUN-
+  tester
+  state
+}
+class "Execution" as EX {
+  frozen copy of the case
+  result
+}
+class "Step Result" as SR {
+  frozen copy of the step
+  result, evidence
+}
+class "Result Correction" as CO {
+  old → new
+  reason · immutable
+}
+class "QA Issue" as QI {
+  code QI-
+  priority, state
+}
+Development "1" *-- "*" TP
+TP "1" *-- "*" TS
+TS "1" *-- "*" TS : child suites
+TS "1" *-- "*" TC
+TC "1" *-- "*" ST
+TP "1" *-- "*" RUN
+RUN "1" *-- "*" EX
+EX "1" *-- "*" SR
+EX "1" o-- "*" CO
+EX "*" -- "*" QI : linked
+EX ..> TC : snapshot of
+@enduml
+```
+
+</details>
+
+
 | Piece | Code | In plain words |
 |---|---|---|
 | **Test plan** | `TP-` | *What* we're going to test, for a Development, in one environment (Staging, UAT…) and stage (System, Regression…). Draft → Active → Closed. |
@@ -49,6 +121,35 @@ flowchart LR
 ## The life of a run
 
 ![Run states](images/diagrams/run-states.svg)
+
+<details>
+<summary>PlantUML source (rendered live by the <a href="https://chromewebstore.google.com/detail/plantuml-for-github/lbokhidfopkdehkmlmpaabacljoediic">PlantUML for GitHub</a> extension)</summary>
+
+```plantuml
+@startuml
+skinparam backgroundColor transparent
+skinparam defaultFontName Verdana
+skinparam shadowing false
+skinparam state {
+  BackgroundColor #ffffff
+  BorderColor #14254a
+  ArrowColor #14254a
+}
+[*] --> Draft : created\n(snapshot of Ready cases)
+Draft --> InProgress : Start Run
+InProgress --> Completed : last result recorded\n(automatic) or Complete
+InProgress --> Draft : Reset to Draft\n(nothing recorded yet)
+Completed --> InProgress : Reopen\n(QA Manager, with reason)
+Draft --> Cancelled : Cancel
+InProgress --> Cancelled : Cancel
+Completed : historical evidence
+Cancelled : terminal
+state "In Progress" as InProgress
+@enduml
+```
+
+</details>
+
 
 - A run is **started** by its tester or a QA lead. It needs at least one execution.
 - It **completes automatically** the moment the last pending result is recorded. No need to

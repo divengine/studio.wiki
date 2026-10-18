@@ -5,6 +5,38 @@ requirement. Traces are what turn a pile of artifacts into a map you can navigat
 
 ![A small trace graph](images/diagrams/trace-example.svg)
 
+<details>
+<summary>PlantUML source (rendered live by the <a href="https://chromewebstore.google.com/detail/plantuml-for-github/lbokhidfopkdehkmlmpaabacljoediic">PlantUML for GitHub</a> extension)</summary>
+
+```plantuml
+@startuml
+skinparam backgroundColor transparent
+skinparam defaultFontName Verdana
+skinparam shadowing false
+skinparam rectangle {
+  BackgroundColor #ffffff
+  BorderColor #14254a
+  RoundCorner 12
+}
+skinparam ArrowColor #14254a
+left to right direction
+rectangle "<b>BR-0001</b>\nClaims are filed\nwithin 90 days" as BR #fff7e6
+rectangle "<b>REQ-0001</b>\nWarn before the\nfiling deadline" as REQ #e9f9ef
+rectangle "<b>UC-0002</b>\nGet deadline\nwarning" as UC #f1ecfe
+rectangle "<b>TC-0007</b>\nValid login\n+ warning shown" as TC #fff1e0
+rectangle "<b>CR-0001</b>\nChange limit\nto 60 days" as CR #fdecee
+rectangle "<b>Diagram</b>\nClaim intake\n(BPMN)" as D #eaf4ff
+REQ --> BR : derives from
+UC --> REQ : refines
+TC --> UC : verifies
+CR --> BR : impacts
+D --> UC : documents
+@enduml
+```
+
+</details>
+
+
 Reading the picture above: the requirement *derives from* a business rule, a use case *refines*
 the requirement, a test case *verifies* the use case, a diagram *documents* it, and a change
 request *impacts* the business rule. If someone asks "what happens if we change the 90-day rule?",
