@@ -20,8 +20,8 @@ skinparam defaultFontName Verdana
 skinparam shadowing false
 skinparam class {
   BackgroundColor #ffffff
-  BorderColor #14254a
-  ArrowColor #14254a
+  BorderColor #335999
+  ArrowColor #335999
 }
 hide methods
 hide circle
@@ -132,8 +132,8 @@ skinparam defaultFontName Verdana
 skinparam shadowing false
 skinparam state {
   BackgroundColor #ffffff
-  BorderColor #14254a
-  ArrowColor #14254a
+  BorderColor #335999
+  ArrowColor #335999
 }
 [*] --> Draft : created\n(snapshot of Ready cases)
 Draft --> InProgress : Start Run

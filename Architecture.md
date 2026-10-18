@@ -19,9 +19,9 @@ skinparam shadowing false
 skinparam componentStyle rectangle
 skinparam component {
   BackgroundColor #ffffff
-  BorderColor #14254a
+  BorderColor #335999
 }
-skinparam ArrowColor #5b7bb8
+skinparam ArrowColor #8fa6cc
 package "Drupal 11 core" as core #f4f6fa {
   [Content moderation\n& workflows] as cm
   [Entity API · Views\nFields · Files] as api
@@ -71,7 +71,7 @@ mcp ..> up : reads via\nJSON:API
 | `divengine_process` | The Unified Process: Developments, phases, iterations, milestones, activities, change requests, baselines, development cases, readiness. |
 | `divengine_qa` | Test management and the verification bridge to the Unified Process. |
 | `divengine_mcp` | Optional: service account and token for the MCP server. |
-| `divengine_studio_theme` | The workspace theme (navy, Verdana, the `[[]]` logo). Gin stays as admin theme. |
+| `divengine_studio_theme` | The workspace theme (Divengine blue `#335999`, Verdana, the `[[]]` mark). Gin stays as admin theme. |
 
 Dependencies point one way: `divengine_artifact` and `divengine_traceability` know nothing about
 the process; `divengine_process` builds on them; `divengine_qa` builds on the process.

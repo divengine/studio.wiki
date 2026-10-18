@@ -4,10 +4,10 @@ skinparam defaultFontName Verdana
 skinparam shadowing false
 skinparam rectangle {
   BackgroundColor #ffffff
-  BorderColor #14254a
+  BorderColor #335999
   RoundCorner 12
 }
-skinparam ArrowColor #14254a
+skinparam ArrowColor #335999
 left to right direction
 rectangle "<b>BR-0001</b>\nClaims are filed\nwithin 90 days" as BR #fff7e6
 rectangle "<b>REQ-0001</b>\nWarn before the\nfiling deadline" as REQ #e9f9ef

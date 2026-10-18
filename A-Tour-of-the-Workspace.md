@@ -2,7 +2,7 @@
 
 Let's take a walk around. Studio has two faces:
 
-- **The workspace**: the navy sidebar you see after logging in. This is where people do their
+- **The workspace**: the blue sidebar you see after logging in. This is where people do their
   daily work: requirements, diagrams, developments, tests.
 - **Configuration**: Drupal's admin area (the *Manage* toolbar at the top and the
   **Configuration** link in the sidebar). This is where administrators tune lifecycles, roles,

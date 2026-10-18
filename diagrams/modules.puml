@@ -5,9 +5,9 @@ skinparam shadowing false
 skinparam componentStyle rectangle
 skinparam component {
   BackgroundColor #ffffff
-  BorderColor #14254a
+  BorderColor #335999
 }
-skinparam ArrowColor #5b7bb8
+skinparam ArrowColor #8fa6cc
 package "Drupal 11 core" as core #f4f6fa {
   [Content moderation\n& workflows] as cm
   [Entity API · Views\nFields · Files] as api
