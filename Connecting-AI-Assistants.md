@@ -47,6 +47,13 @@ sequenceDiagram
      --header "Authorization: Basic $(base64 -w0 < private/divengine-mcp.token)"
    ```
 
+## What agents can read
+
+- Artifacts, diagrams and traces through JSON:API.
+- **The code** of the Developments the bot belongs to, with the `code_*` tools
+  (`code_repositories`, `code_tree`, `code_find_files`, `code_read`, `code_search`). See
+  [Code Source](Code-Source#for-ai-agents-mcp).
+
 ## Good to know
 
 - **Read-only by design.** The AI can look, not touch. Your approvals and test results stay in

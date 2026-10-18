@@ -22,7 +22,7 @@ flowchart LR
 | PostgreSQL | 14 or newer (16 tested) | Needs the `pg_trgm` extension. |
 | Composer | 2.x | To download Drupal core and the libraries. |
 | A web server | Caddy, nginx or Apache | Anything that can talk to PHP-FPM. |
-| Git | any | To clone the repository. |
+| Git | any | To clone the repository, and for [Code Source](Code-Source) to read your code. |
 
 > 🐘 Why PostgreSQL? It's what Studio is developed and tested on. Drupal itself supports MySQL and
 > SQLite too, but stick with PostgreSQL unless you enjoy surprises.

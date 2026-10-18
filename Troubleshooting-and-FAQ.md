@@ -64,6 +64,14 @@ for example linking records of two Developments, or relating a test with somethi
 Not from the UI yet. Studio is Drupal, so the Migrate API, JSON:API or a small Drush script all
 work. Contributions welcome!
 
+**"The repository path is outside the allowed repository roots."**
+Clone it below one of the roots in Configuration → Code Source (default `/opt/repos`), or add its
+folder to the roots.
+
+**Indexing says the ref "does not resolve to a commit".**
+The ref must exist in the clone on the server. Run `git fetch` there, and use the exact name
+(`main`, `origin/main`, `v1.2`).
+
 ## For administrators
 
 **How do I back up Studio?**

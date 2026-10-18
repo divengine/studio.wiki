@@ -79,6 +79,7 @@ mcp ..> up : reads via\nJSON:API
 | `divengine_timesheet` | Timesheet entries, allocated vs spent time, timer, weekly grid, reports. |
 | `divengine_thread` | Discussion with attachments on every record (core comments), side panel. |
 | `divengine_articles` | Knowledge base: articles (nodes) in a hierarchy, access by Development through node grants. |
+| `divengine_source` | Code Source: repositories, refs and snapshots; index tables; code browser; MCP `code_*` tools. |
 | `divengine_mcp` | Optional: service account and token for the MCP server. |
 | `divengine_studio_theme` | The workspace theme (Divengine blue `#335999`, Verdana, the `[[]]` mark). Gin stays as admin theme. |
 

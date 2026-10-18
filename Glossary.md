@@ -62,6 +62,12 @@ parent project (subprojects).
 
 **Recipe** — Drupal's way to package a site's modules and configuration. Studio installs with one.
 
+**Repository (Code Source)** — A local Git clone registered in a Development (`SRC-0001`).
+
+**Ref** — A branch, tag or remote-tracking ref of a repository that Studio indexes.
+
+**Snapshot (Code Source)** — An indexing of a ref at a commit; never changes.
+
 **Stage** — A column of a project board (To Do, In Progress…), with a category: not started, in
 progress, done or cancelled.
 

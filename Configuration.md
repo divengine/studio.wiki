@@ -19,6 +19,7 @@ Studio Managers see the configuration in the Studio theme; site administrators g
 | **Unified Process** | Divengine Studio → Unified Process | Development cases, lifecycle phase types, disciplines, process roles, activity and work product definitions. |
 | **Test management** | Divengine Studio → Test management | Environments (with their default test URL), stages, priorities, tags. |
 | **Projects** | Divengine Studio → Projects | Task stages (board columns and their category), task types (Epic, Feature, Story, Task, Bug) and their colours. |
+| **Code Source** | Divengine Studio → Code Source | Allowed repository roots, largest file shown, git executable. |
 | **Text formats** | Configuration → Content authoring | The *Diagram* button lives in Basic and Full HTML; QA issues use the *QA Issue* format with tables. |
 
 ## Unified Process configuration

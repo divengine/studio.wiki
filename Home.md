@@ -28,6 +28,7 @@ ordinary PHP hosting and you own your data.
 | Capture requirements, rules and decisions | [Artifacts](Artifacts) |
 | Connect things and see the impact of a change | [Traceability](Traceability) |
 | Discuss any record and attach files | [Discussions & attachments](Discussions-and-Attachments) |
+| Browse a Development's Git repositories (and let agents read them) | [Code Source](Code-Source) |
 | Draw BPMN processes and UML diagrams | [Diagrams](Diagrams) |
 | Organise work in projects, tasks and Kanban boards | [Project management](Project-Management) |
 | Track the time spent on tasks and projects | [Timesheets](Timesheets) |
@@ -52,6 +53,7 @@ flowchart LR
     subgraph Know["📚 Knowledge"]
         A[Artifacts<br/>requirements · use cases · rules · decisions]
         D[Diagrams<br/>BPMN · UML]
+        SRC[Code<br/>Git repositories]
         KB["Knowledge base<br/>articles · #91;#91;CODE#93;#93; links"]
     end
     subgraph Plan["🗺️ Process"]
@@ -70,6 +72,7 @@ flowchart LR
     end
     A <-->|traces| D
     KB -->|mentions| A
+    SRC -->|belongs to| P
     A -->|belong to| P
     C -->|impacts| A
     B -->|freezes| A
