@@ -21,6 +21,14 @@ make it writable by PHP, and clear caches (`drush cr`).
 You need to be its owner, its responsible person or a **member**. Ask the responsible person to add
 you in the Development's *Edit* tab. See [Users and roles](Users-and-Roles).
 
+**I can't see a project, or its board is empty for me.**
+You need to be its owner, manager or a member, or a member of one of its parent projects. Ask the
+project manager to add you.
+
+**I can't drop a card in a column.**
+The move was refused: usually the stage isn't on that project's board, or you can't edit the task.
+The message on screen says which.
+
 **I'm a tester but I don't see some runs.**
 Testers only see the runs assigned to them. Ask your QA lead to reassign the run or create one for
 you, or create your own from an active plan with **New Test Run**.

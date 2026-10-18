@@ -47,11 +47,22 @@ no access by itself.
 
 **QA issue** — A defect found by testing, linked to the executions that show it.
 
+**Project** — A team's container of tasks, with a key (`BILL`) that prefixes task codes. Can have a
+parent project (subprojects).
+
 **Readiness** — The advisory check of what a Development case asks for and what's still missing.
 
 **Recipe** — Drupal's way to package a site's modules and configuration. Studio installs with one.
 
+**Stage** — A column of a project board (To Do, In Progress…), with a category: not started, in
+progress, done or cancelled.
+
+**Subtask** — A task whose parent is another task of the same project.
+
 **Snapshot (test run)** — The frozen copy of the plan's Ready test cases taken when a run is created.
+
+**Task** — A unit of work in a project (`BILL-0001`): type, stage, priority, assignees, deadline,
+subtasks, related tasks and comments.
 
 **Test case / plan / suite / step / run** — See [Test management](Test-Management).
 

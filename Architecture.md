@@ -37,6 +37,7 @@ package "Divengine Studio" #eef2fb {
   [divengine_diagram_embed\ndiagrams in text] as emb
   [divengine_process\nUnified Process] as up
   [divengine_qa\ntest management] as qa
+  [divengine_project\nprojects & tasks] as prj
   [divengine_mcp\n(optional)] as mcp
   [divengine_studio_theme] as theme
 }
@@ -51,6 +52,8 @@ up --> art
 up --> tr
 qa --> up
 qa --> tr
+prj --> tr
+prj --> dcore
 art --> cm
 up --> api
 mcp ..> up : reads via\nJSON:API
@@ -70,6 +73,7 @@ mcp ..> up : reads via\nJSON:API
 | `divengine_diagram_embed` | The CKEditor 5 *Diagram* button and the `<drupal-diagram>` filter. |
 | `divengine_process` | The Unified Process: Developments, phases, iterations, milestones, activities, change requests, baselines, development cases, readiness. |
 | `divengine_qa` | Test management and the verification bridge to the Unified Process. |
+| `divengine_project` | Project management: projects, subprojects, tasks, subtasks, stages, task types, boards; related tasks as traces; comments. |
 | `divengine_mcp` | Optional: service account and token for the MCP server. |
 | `divengine_studio_theme` | The workspace theme (Divengine blue `#335999`, Verdana, the `[[]]` mark). Gin stays as admin theme. |
 

@@ -26,11 +26,12 @@ So to give Alice access to the *Billing platform*, you give her a role (say, *Co
 
 | Role | For | Highlights |
 |---|---|---|
-| **Content editor** | Analysts, designers, engineers | Create and edit artifacts, diagrams and traces; move them through their lifecycles; use the Unified Process; read test plans. |
+| **Content editor** | Analysts, designers, engineers | Create and edit artifacts, diagrams and traces; move them through their lifecycles; use the Unified Process; work on project tasks and comment; read test plans. |
 | **QA User** | People who need to read testing | Read test plans and the runs assigned to them. |
 | **QA Tester** | Testers | Execute assigned runs, record results and evidence, report QA issues. Sees only their own runs. |
 | **QA Lead** | Test leads | Design plans, create and assign runs, dashboard and reports, link tests to requirements. |
 | **QA Manager** | Head of QA | Everything a lead can do, plus QA configuration, reopening runs and deleting QA records. |
+| **Project Manager** | Team leads | Create projects and subprojects, edit any project they see. |
 | **Administrator** | Site admins | Everything. |
 
 ![Roles](images/screens/roles.png)
@@ -48,6 +49,9 @@ You can give someone *Content editor* and *QA Lead* at the same time; roles add 
 | View / create / edit artifact (and per type) | Artifacts. |
 | Use *lifecycle* transition *X* | Moving artifacts between states (e.g. *approve* requirements). |
 | View / create / edit trace links | Traceability. |
+| Use projects | See your projects and work on their tasks. |
+| Manage projects | Create projects; edit and delete any project you see. |
+| Administer projects | See every project; edit stages and task types. |
 | Use test management | Read QA. |
 | Execute tests | Tester actions. |
 | Manage test management | Lead actions. |

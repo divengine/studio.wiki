@@ -74,6 +74,7 @@ you can answer by following the arrows backwards. That's impact analysis, withou
 | Produces / Consumes | Is produced / consumed by | Activities and their work products. |
 | Includes / Extends / Generalizes | — | UML relationships between use cases. |
 | References | Is referenced by | A plain mention, nothing stronger. |
+| Relates to · Blocks · Duplicates | Relates to · Is blocked by · Is duplicated by | Between [project tasks](Project-Management) only. |
 
 ## Adding a trace
 

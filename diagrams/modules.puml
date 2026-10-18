@@ -23,6 +23,7 @@ package "Divengine Studio" #eef2fb {
   [divengine_diagram_embed\ndiagrams in text] as emb
   [divengine_process\nUnified Process] as up
   [divengine_qa\ntest management] as qa
+  [divengine_project\nprojects & tasks] as prj
   [divengine_mcp\n(optional)] as mcp
   [divengine_studio_theme] as theme
 }
@@ -37,6 +38,8 @@ up --> art
 up --> tr
 qa --> up
 qa --> tr
+prj --> tr
+prj --> dcore
 art --> cm
 up --> api
 mcp ..> up : reads via\nJSON:API

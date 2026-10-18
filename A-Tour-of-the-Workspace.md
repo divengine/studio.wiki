@@ -15,8 +15,10 @@ Let's take a walk around. Studio has two faces:
 | Link | What you'll find |
 |---|---|
 | **My work** | Your open activities, the iterations in progress and the change requests waiting for a decision. Your daily home page. |
+| **My tasks** | The open tasks assigned to you, overdue ones first, and the ones you reported. |
 | **My test runs** | The test runs assigned to you, and the QA issues assigned to you. Testers live here. |
 | **Developments** | The projects (we call them *Developments*) you're part of. |
+| **Projects** | Your projects and subprojects, as a tree, each with its board. |
 | **QA dashboard** | Numbers, charts and gaps across all test activity (QA Leads and Managers). |
 | **Quality** | Every test plan you can see. |
 | **QA issues** | Bugs found by testing, open ones first. |
@@ -62,6 +64,7 @@ chat without ambiguity:
 | `DEV-` | Development |
 | `REQ-`, `UC-`, `BR-`… | Artifacts (per type) |
 | `CR-` | Change request |
+| `BILL-0001`… | Tasks, prefixed with their project's key |
 | `TP-`, `TS-`, `TC-` | Test plan, suite, case |
 | `RUN-` | Test run |
 | `QI-` | QA issue |

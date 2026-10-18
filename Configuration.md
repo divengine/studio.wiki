@@ -16,6 +16,7 @@ their organisation works. Everything lives under **Configuration** in the sideba
 | **Diagram types** | Divengine Studio → Diagram types | The notations available (BPMN, UML). |
 | **Unified Process** | Divengine Studio → Unified Process | Development cases, lifecycle phase types, disciplines, process roles, activity and work product definitions. |
 | **Test management** | Divengine Studio → Test management | Environments (with their default test URL), stages, priorities, tags. |
+| **Projects** | Divengine Studio → Projects | Task stages (board columns and their category), task types (Epic, Feature, Story, Task, Bug) and their colours. |
 | **Text formats** | Configuration → Content authoring | The *Diagram* button lives in Basic and Full HTML; QA issues use the *QA Issue* format with tables. |
 
 ## Unified Process configuration

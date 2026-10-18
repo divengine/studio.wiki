@@ -22,6 +22,7 @@ different set of questions:
 | An **architect or designer** | Keep diagrams and decisions next to the requirements they serve, with real links between them. |
 | A **project or process manager** | Run a Development through phases, iterations and milestones, and get an honest readiness check before each milestone. |
 | A **tester or QA lead** | Design test plans, run them, record evidence, report issues, and show which requirements are verified. |
+| A **team lead** | Plan the work on boards, split it into subtasks, see what's blocked and what's overdue. |
 | A **developer** | Find out what a feature is supposed to do, why, and how it will be tested, without digging through old chats. |
 
 ## The building blocks
@@ -50,6 +51,11 @@ mindmap
       Change requests
       Baselines
       Readiness
+    Project management
+      Projects & subprojects
+      Tasks & subtasks
+      Kanban boards
+      Comments
     Test management
       Plans, suites, cases
       Runs & results
@@ -68,6 +74,8 @@ mindmap
   direction and, if you want, a rationale.
 - **[Developments](Unified-Process)** organise the work using the Unified Process: four phases,
   each closed by a milestone, iterations inside them, activities, work products and change requests.
+- **[Project management](Project-Management)** organises the day-to-day work: projects and
+  subprojects, tasks and subtasks on Kanban boards, related tasks and comments.
 - **[Test management](Test-Management)** turns quality into evidence: test plans, runs that freeze
   exactly what was tested, step-by-step results, attachments and QA issues.
 

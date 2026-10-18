@@ -27,6 +27,7 @@ ordinary PHP hosting and you own your data.
 | Capture requirements, rules and decisions | [Artifacts](Artifacts) |
 | Connect things and see the impact of a change | [Traceability](Traceability) |
 | Draw BPMN processes and UML diagrams | [Diagrams](Diagrams) |
+| Organise work in projects, tasks and Kanban boards | [Project management](Project-Management) |
 | Run a project with phases, iterations and milestones | [The Unified Process](Unified-Process) |
 | Plan and run tests, report bugs | [Test management](Test-Management) |
 | Give people the right access | [Users and roles](Users-and-Roles) |
@@ -54,6 +55,10 @@ flowchart LR
         C[Change requests]
         B[Baselines]
     end
+    subgraph Work["🗂️ Work"]
+        PR[Projects & subprojects]
+        TK[Tasks & boards]
+    end
     subgraph Prove["✅ Quality"]
         T[Test plans & runs]
         Q[QA issues]
@@ -64,6 +69,8 @@ flowchart LR
     B -->|freezes| A
     T -->|verifies| A
     T -->|finds| Q
+    TK <-->|traces| D
+    PR --> TK
 ```
 
 > 💡 **The one idea to remember:** nothing in Studio is connected by guesswork. If two things
