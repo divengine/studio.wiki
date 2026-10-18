@@ -29,11 +29,19 @@ activities, work products and readiness criteria are required or recommended.
 
 **Discipline** — An area of engineering concern (Requirements, Test…) active across phases.
 
+**Discussion** — Messages and attachments on a record, like a chatter.
+
 **Evidence** — Files attached to test executions and steps. Stored privately and append-only.
 
 **Execution** — One test case inside a test run: a frozen copy of the case and its result.
 
 **Iteration** — A short, time-boxed cycle of work inside a phase.
+
+**Knowledge article** — A page of the knowledge base (`KB-0001`), possibly under a parent article
+and belonging to a Development.
+
+**Mention** — A `[[CODE]]` link in a text. Records list the texts that mention them
+("Mentioned in").
 
 **Milestone** — The checkpoint that closes a phase: Lifecycle Objectives, Lifecycle
 Architecture, Initial Operational Capability, Product Release.

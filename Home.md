@@ -24,8 +24,10 @@ ordinary PHP hosting and you own your data.
 | Understand what Studio is and who it's for | [What is Divengine Studio?](What-is-Divengine-Studio) |
 | Install it on your machine or server | [Installation](Installation) |
 | Get a feel for the screens | [A tour of the workspace](A-Tour-of-the-Workspace) |
+| Document a Development like a wiki, with `[[CODE]]` links | [Knowledge base](Knowledge-Base) |
 | Capture requirements, rules and decisions | [Artifacts](Artifacts) |
 | Connect things and see the impact of a change | [Traceability](Traceability) |
+| Discuss any record and attach files | [Discussions & attachments](Discussions-and-Attachments) |
 | Draw BPMN processes and UML diagrams | [Diagrams](Diagrams) |
 | Organise work in projects, tasks and Kanban boards | [Project management](Project-Management) |
 | Track the time spent on tasks and projects | [Timesheets](Timesheets) |
@@ -50,6 +52,7 @@ flowchart LR
     subgraph Know["📚 Knowledge"]
         A[Artifacts<br/>requirements · use cases · rules · decisions]
         D[Diagrams<br/>BPMN · UML]
+        KB[Knowledge base<br/>articles · [[CODE]] links]
     end
     subgraph Plan["🗺️ Process"]
         P[Developments<br/>phases · iterations · milestones]
@@ -66,6 +69,7 @@ flowchart LR
         Q[QA issues]
     end
     A <-->|traces| D
+    KB -->|mentions| A
     A -->|belong to| P
     C -->|impacts| A
     B -->|freezes| A

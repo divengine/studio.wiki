@@ -32,7 +32,8 @@ So to give Alice access to the *Billing platform*, you give her a role (say, *Co
 | **QA Lead** | Test leads | Design plans, create and assign runs, dashboard and reports, link tests to requirements. |
 | **QA Manager** | Head of QA | Everything a lead can do, plus QA configuration, reopening runs and deleting QA records. |
 | **Project Manager** | Team leads | Create projects and subprojects, edit any project they see, see everyone's timesheets on them. |
-| **Administrator** | Site admins | Everything. |
+| **Studio Manager** | Heads of engineering, process owners | Everything in Studio's business logic: all records, the process, QA, projects, timesheets, knowledge, discussions and their configuration. Not a Drupal site administrator: no modules, themes or user administration, and always the Studio theme. |
+| **Administrator** | Site admins | Everything, including Drupal site administration (admin theme). |
 
 ![Roles](images/screens/roles.png)
 

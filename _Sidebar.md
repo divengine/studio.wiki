@@ -8,9 +8,11 @@
 - [A tour of the workspace](A-Tour-of-the-Workspace)
 
 **Knowledge**
+- [Knowledge base](Knowledge-Base)
 - [Artifacts](Artifacts)
 - [Traceability](Traceability)
 - [Diagrams](Diagrams)
+- [Discussions & attachments](Discussions-and-Attachments)
 
 **Work**
 - [Project management](Project-Management)

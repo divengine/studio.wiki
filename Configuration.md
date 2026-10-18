@@ -1,10 +1,12 @@
 # Configuration
 
-Most people never need this page. It's for administrators who want to adapt Studio to the way
+Most people never need this page. It's for Studio Managers and administrators who want to adapt Studio to the way
 their organisation works. Everything lives under **Configuration** in the sidebar
 (`/admin/divengine`), which opens the Drupal admin area with the Gin theme.
 
-![Configuration](images/screens/configuration.png)
+Studio Managers see the configuration in the Studio theme; site administrators get Drupal's admin theme (Gin).
+
+![Configuration as a Studio Manager](images/screens/configuration-manager.png)
 
 ## What you can tune
 

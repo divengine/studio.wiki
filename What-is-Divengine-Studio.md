@@ -36,6 +36,10 @@ mindmap
       Business rules
       Decisions & risks
       Knowledge & standards
+    Knowledge base
+      Articles in a tree
+      [[CODE]] links
+      Mentioned in
     Diagrams
       BPMN processes
       UML diagrams

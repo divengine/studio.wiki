@@ -77,6 +77,8 @@ mcp ..> up : reads via\nJSON:API
 | `divengine_qa` | Test management and the verification bridge to the Unified Process. |
 | `divengine_project` | Project management: projects, subprojects, tasks, subtasks, stages, task types, boards; related tasks as traces; comments. |
 | `divengine_timesheet` | Timesheet entries, allocated vs spent time, timer, weekly grid, reports. |
+| `divengine_thread` | Discussion with attachments on every record (core comments), side panel. |
+| `divengine_articles` | Knowledge base: articles (nodes) in a hierarchy, access by Development through node grants. |
 | `divengine_mcp` | Optional: service account and token for the MCP server. |
 | `divengine_studio_theme` | The workspace theme (Divengine blue `#335999`, Verdana, the `[[]]` mark). Gin stays as admin theme. |
 
@@ -141,6 +143,8 @@ sequenceDiagram
 - **New Development-scoped entity type:** give it a `development` field and add it with
   `hook_divengine_process_scoped_types_alter()`; visibility comes for free.
 - **New trace end:** `hook_divengine_trace_end_types_alter()`.
+- **Discussion on a new record type:** `hook_divengine_thread_types_alter()`.
+- **New `[[CODE]]` target:** `hook_divengine_code_fields_alter()` (entity type → code field).
 - **New notation:** a modeler notation plugin, like the BPMN and UML modules.
 - **Extend a Development case from a recipe:** the `addLines` config action.
 

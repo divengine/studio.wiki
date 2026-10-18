@@ -19,6 +19,7 @@ Let's take a walk around. Studio has two faces:
 | **My timesheets** | Your week of time, task by task, in a grid. |
 | **My test runs** | The test runs assigned to you, and the QA issues assigned to you. Testers live here. |
 | **Developments** | The projects (we call them *Developments*) you're part of. |
+| **Knowledge** | Articles: general knowledge and the documentation of each Development. |
 | **Projects** | Your projects and subprojects, as a tree, each with its board. |
 | **Timesheet report** | Time over a period, by person, project or task. |
 | **QA dashboard** | Numbers, charts and gaps across all test activity (QA Leads and Managers). |
@@ -31,6 +32,8 @@ Let's take a walk around. Studio has two faces:
 
 You only see what your role allows. A tester, for example, won't see the QA dashboard, and nobody
 sees the records of a Development they're not a member of.
+
+Each entry has its own icon, so the sidebar is easy to scan.
 
 ## Anatomy of a record page
 
@@ -54,7 +57,10 @@ flowchart TB
    when the action makes sense: you won't see *Close* on something that's still a draft.
 2. **Cards** summarise the situation: readiness, next milestone, pass rate…
 3. **Sections** list related records with their own actions (*Add suite*, *Report QA issue*…).
-4. **Traces** show how the record connects to everything else.
+4. **Traces** show how the record connects to everything else, and **Mentioned in** lists the texts
+   that link to it.
+5. **Discussion** (on the right, on wide screens): messages and attachments. See
+   [Discussions & attachments](Discussions-and-Attachments).
 
 ## Codes everywhere
 

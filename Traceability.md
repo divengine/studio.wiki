@@ -104,6 +104,12 @@ confidence. Handy for audits, or for spotting links someone created with low con
 
 ![Trace links](images/screens/traces.png)
 
+## Mentions are not traces
+
+Writing `[[REQ-0001]]` in a text creates a **mention** (a link and a "Mentioned in" entry on the
+requirement), not a trace. Traces are deliberate, typed relationships; mentions are prose. See
+[Knowledge base](Knowledge-Base#link-any-record-by-its-code-code).
+
 ## Gaps: traces that *should* exist
 
 Studio also tells you about the traces that are missing. For example, an approved requirement
