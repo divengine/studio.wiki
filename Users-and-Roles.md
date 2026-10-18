@@ -57,6 +57,10 @@ You can give someone *Content editor* and *QA Lead* at the same time; roles add 
 | Log time | Record your own timesheet entries. |
 | Explore / Manage database schemas | See databases, explorer and evolution / register databases and import snapshots. |
 | Import database snapshots | Push snapshots over HTTP (analyzer accounts). |
+| Read code docs | Read extracted technical documentation in visible Developments. |
+| Manage code docs | Register documentation sets and import snapshots. |
+| Publish code docs | Push documentation from scripts into Developments the account belongs to. |
+| Administer code docs | Delete ready documentation history in visible Developments. |
 | Manage timesheets | See and correct everyone's entries on the projects you see; filter the report by person. |
 | Use test management | Read QA. |
 | Execute tests | Tester actions. |
@@ -67,6 +71,11 @@ Tip: approving requirements is a separate permission (*use requirement_lifecycle
 approve*). Give it only to the people who should have the final word.
 
 ## Process roles are not permissions
+
+The **Code docs publisher** role is for extraction scripts and CI: it grants upload
+permission only. Add the account to the Developments it feeds. Content editors,
+Project Managers and the MCP agent receive read access; Studio Managers can manage
+the documentation. See [Code docs](Code-Docs).
 
 Inside a Development you also assign **process roles** (Requirements Analyst, Tester…). Those
 describe responsibilities and feed the readiness check, but they **don't grant access**. Keep that

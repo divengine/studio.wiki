@@ -126,6 +126,11 @@ Put it in cron after your `git fetch`, and Studio follows your branches automati
 
 ## Who can do what
 
+For signatures, documentation comments, parameters and relationships extracted from
+the source, use [Code docs](Code-Docs). Link a documentation set to this repository
+to open a symbol's source at its documented commit. The PHP/TypeScript demo scripts
+register both source repositories and documentation sets together.
+
 | Permission | Allows |
 |---|---|
 | Browse source code | See the repositories of your Developments and read their code. Content editors, Project Managers and the MCP agent have it. |

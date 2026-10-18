@@ -53,11 +53,32 @@ sequenceDiagram
 - **The code** of the Developments the bot belongs to, with the `code_*` tools
   (`code_repositories`, `code_tree`, `code_find_files`, `code_read`, `code_search`). See
   [Code Source](Code-Source#for-ai-agents-mcp).
+- **Technical documentation extracted from code**, with the `codedocs_*` tools:
+  symbols, parameters, references, HTTP endpoints and snapshot comparisons. See
+  [Code docs](Code-Docs#for-ai-agents-mcp).
 - **The database schemas** of those Developments, with the `database_*` tools
   (`database_databases`, `database_tables`, `database_table`, `database_findings`,
   `database_changes`). See [Database schemas](Database-Schemas#for-ai-agents-mcp).
 
 ## Good to know
+
+### Code documentation
+
+Agents can also read extracted technical documentation through the `codedocs_*`
+tools: list documentation sets and snapshots, browse units, search symbols, read
+parameters and references, list extracted endpoints and compare captures. See
+[Code docs](Code-Docs#for-ai-agents-mcp) for the tool names and examples.
+
+Enable the `codedocs` plugin in MCP settings, grant the agent role **Read code docs**
+(`use code docs`), and add the bot to the relevant Developments. The current MCP
+recipe, Code Docs installation/update and `divengine:mcp-setup` configure the
+plugin and role; Development membership remains explicit.
+
+The [PHP/TypeScript example scripts](https://github.com/divengine/studio/tree/main/scripts/codedocs-demo)
+populate a neutral shop Development and include `read-mcp.py`, which reads its
+documentation through the actual MCP endpoint using the existing private token.
+
+### Access and authentication
 
 - **Read-only by design.** The AI can look, not touch. Your approvals and test results stay in
   human hands.

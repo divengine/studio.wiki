@@ -29,6 +29,7 @@ ordinary PHP hosting and you own your data.
 | Connect things and see the impact of a change | [Traceability](Traceability) |
 | Discuss any record and attach files | [Discussions & attachments](Discussions-and-Attachments) |
 | Browse a Development's Git repositories (and let agents read them) | [Code Source](Code-Source) |
+| Read documentation extracted from PHP, TypeScript, Java or other code | [Code docs](Code-Docs) |
 | Explore database schemas and see how they change | [Database schemas](Database-Schemas) |
 | Draw BPMN processes and UML diagrams | [Diagrams](Diagrams) |
 | Organise work in projects, tasks and Kanban boards | [Project management](Project-Management) |
