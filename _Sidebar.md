@@ -14,6 +14,7 @@
 - [Diagrams](Diagrams)
 - [Discussions & attachments](Discussions-and-Attachments)
 - [Code Source](Code-Source)
+- [Database schemas](Database-Schemas)
 
 **Work**
 - [Project management](Project-Management)

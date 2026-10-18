@@ -32,6 +32,7 @@ So to give Alice access to the *Billing platform*, you give her a role (say, *Co
 | **QA Lead** | Test leads | Design plans, create and assign runs, dashboard and reports, link tests to requirements. |
 | **QA Manager** | Head of QA | Everything a lead can do, plus QA configuration, reopening runs and deleting QA records. |
 | **Project Manager** | Team leads | Create projects and subprojects, edit any project they see, see everyone's timesheets on them. |
+| **Database analyzer** | CI service accounts | Only pushes database snapshots over HTTP into the Developments it is a member of. |
 | **Studio Manager** | Heads of engineering, process owners | Everything in Studio's business logic: all records, the process, QA, projects, timesheets, knowledge, discussions and their configuration. Not a Drupal site administrator: no modules, themes or user administration, and always the Studio theme. |
 | **Administrator** | Site admins | Everything, including Drupal site administration (admin theme). |
 
@@ -54,6 +55,8 @@ You can give someone *Content editor* and *QA Lead* at the same time; roles add 
 | Manage projects | Create projects; edit and delete any project you see. |
 | Administer projects | See every project; edit stages and task types. |
 | Log time | Record your own timesheet entries. |
+| Explore / Manage database schemas | See databases, explorer and evolution / register databases and import snapshots. |
+| Import database snapshots | Push snapshots over HTTP (analyzer accounts). |
 | Manage timesheets | See and correct everyone's entries on the projects you see; filter the report by person. |
 | Use test management | Read QA. |
 | Execute tests | Tester actions. |

@@ -72,6 +72,14 @@ folder to the roots.
 The ref must exist in the clone on the server. Run `git fetch` there, and use the exact name
 (`main`, `origin/main`, `v1.2`).
 
+**"No database is registered with the identifier …"**
+The snapshot names a database Studio does not know. Register it in a Development with that
+identifier, or say which database to import into (`--database=DB-0001`, or `?database=` over HTTP).
+
+**The import says "unchanged".**
+The schema is the same as the latest snapshot, so Studio kept history clean. Add `force` if you
+really want a snapshot of it.
+
 ## For administrators
 
 **How do I back up Studio?**

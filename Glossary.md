@@ -64,9 +64,17 @@ parent project (subprojects).
 
 **Repository (Code Source)** — A local Git clone registered in a Development (`SRC-0001`).
 
+**Database (schemas)** — A logical database of a Development (`DB-0001`), addressed by analyzers through its identifier.
+
+**Contract (database)** — The JSON any analyzer sends to describe a schema; adapters turn other formats (SchemaSpy XML) into it.
+
 **Ref** — A branch, tag or remote-tracking ref of a repository that Studio indexes.
 
 **Snapshot (Code Source)** — An indexing of a ref at a commit; never changes.
+
+**Snapshot (database)** — The schema of a database at a moment, as an analyzer saw it; never changes.
+
+**Implied relationship** — A relationship an analyzer guessed from names and types, not enforced by the database.
 
 **Stage** — A column of a project board (To Do, In Progress…), with a category: not started, in
 progress, done or cancelled.

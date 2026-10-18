@@ -20,6 +20,7 @@ Let's take a walk around. Studio has two faces:
 | **My test runs** | The test runs assigned to you, and the QA issues assigned to you. Testers live here. |
 | **Developments** | The projects (we call them *Developments*) you're part of. |
 | **Code** | The Git repositories of your Developments: browse branches and files. |
+| **Databases** | The database schemas of your Developments: explorer, tables, evolution. |
 | **Knowledge** | Articles: general knowledge and the documentation of each Development. |
 | **Projects** | Your projects and subprojects, as a tree, each with its board. |
 | **Timesheet report** | Time over a period, by person, project or task. |

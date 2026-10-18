@@ -53,6 +53,9 @@ sequenceDiagram
 - **The code** of the Developments the bot belongs to, with the `code_*` tools
   (`code_repositories`, `code_tree`, `code_find_files`, `code_read`, `code_search`). See
   [Code Source](Code-Source#for-ai-agents-mcp).
+- **The database schemas** of those Developments, with the `database_*` tools
+  (`database_databases`, `database_tables`, `database_table`, `database_findings`,
+  `database_changes`). See [Database schemas](Database-Schemas#for-ai-agents-mcp).
 
 ## Good to know
 

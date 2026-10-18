@@ -80,6 +80,7 @@ mcp ..> up : reads via\nJSON:API
 | `divengine_thread` | Discussion with attachments on every record (core comments), side panel. |
 | `divengine_articles` | Knowledge base: articles (nodes) in a hierarchy, access by Development through node grants. |
 | `divengine_source` | Code Source: repositories, refs and snapshots; index tables; code browser; MCP `code_*` tools. |
+| `divengine_database` | Database schemas: databases and immutable snapshots fed through a normalized contract (adapters per analyzer, SchemaSpy included), fact tables, findings, JointJS + ELK schema explorer, schema evolution, MCP `database_*` tools. |
 | `divengine_mcp` | Optional: service account and token for the MCP server. |
 | `divengine_studio_theme` | The workspace theme (Divengine blue `#335999`, Verdana, the `[[]]` mark). Gin stays as admin theme. |
 
