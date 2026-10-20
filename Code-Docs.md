@@ -10,7 +10,7 @@ C++, JavaScript and other extractors can send the same common JSON contract.
 There is no separate Drupal module for each language. OpenAPI specifications are
 a separate concern; this feature documents declarations and relationships in code.
 
-![PHP and TypeScript documentation sets in a Development](images/screens/codedocs.png)
+![PHP, TypeScript and Java documentation sets in a Development](images/screens/codedocs.png)
 
 ## How it works
 
@@ -40,19 +40,27 @@ stay fixed after the first snapshot.
 ## Browsing documentation
 
 The documentation set shows its history, branches, commits and documentation
-coverage. Open a snapshot to search declarations and browse extracted units.
+coverage. Open a snapshot to browse it like an API reference: the units on the left
+(packages and their files, or folders and their modules), the open unit on the right.
 
 ![A documentation set with two captured versions](images/screens/codedocs-history.png)
 
-![TypeScript symbols and documentation coverage](images/screens/codedocs-snapshot.png)
+![A Java snapshot: the unit tree, coverage by unit and changes since the previous capture](images/screens/codedocs-snapshot.png)
 
-The snapshot page includes:
+Without a unit open, the snapshot page summarizes:
 
-- Units, top-level symbols, members, references and endpoint counts.
-- Search by symbol name, qualified name or stable key.
-- Signatures, summaries and the files or modules containing the declarations.
-- Routes and HTTP calls discovered by the extractor.
-- Added, removed and changed declarations compared with the preceding capture.
+- what is documented: classes, interfaces, methods, components, hooks… by kind;
+- **documentation coverage** per unit, least documented first, and the list of
+  undocumented public symbols;
+- routes and HTTP calls discovered by the extractor;
+- added, removed and changed declarations compared with the preceding capture.
+
+Open a unit to read its documentation and its declarations, each with its
+signature, summary and members.
+
+![A Java class with its fields, constructor and methods](images/screens/codedocs-unit.png)
+
+Search finds symbols by name, qualified name or stable key, across all units.
 
 Coverage counts public or exported handwritten API declarations. Generated symbols
 and overrides that inherit documentation are excluded. Moving a declaration to
@@ -60,14 +68,19 @@ another line does not make it a documentation change.
 
 ## Symbol pages and source links
 
-Open a symbol to read its signature, parameters, documentation tags, members,
-outgoing references and the declarations that reference it.
+Open a symbol to read its signature, documentation, parameters, documentation tags,
+members, what it uses and what uses it. Only the sections that have something to say
+are shown.
 
-![A PHP method with parameters, documentation tags and its source link](images/screens/codedocs-symbol.png)
+An override without its own documentation shows the documentation it inherits, with
+a link to the declaration it comes from, and its parameters take their descriptions
+from there.
+
+![A Java method that inherits its documentation from the interface it implements](images/screens/codedocs-symbol.png)
 
 Link the set to a [Code Source](Code-Source) repository and, when needed, a folder
-inside it. **View source at this commit** appears when an indexed repository ref
-matches the documented commit, so the link opens the corresponding code.
+inside it. **View source** appears when an indexed repository ref matches the documented
+commit; it opens the file at the declaration's line.
 
 Language-specific facts remain available in **Extractor details**. Imported
 documentation is displayed as text.
@@ -98,7 +111,7 @@ a new revision; `--dry-run` only describes the upload.
 
 Custom extractors can emit the [common JSON contract and API](https://github.com/divengine/studio/blob/main/web/modules/custom/divengine_codedocs/README.md).
 
-## Runnable PHP and TypeScript examples
+## Runnable PHP, TypeScript and Java examples
 
 The repository contains a small shop backend and frontend, and scripts that
 create real projects in the server workspace:
@@ -108,11 +121,13 @@ cd /path/to/studio
 bash scripts/codedocs-demo/refresh.sh
 ```
 
-The script creates `~/workspace/codedocs-demo/php-shop` and `ts-shop`, registers
-their Git repositories and documentation sets, and imports real extractor output
-into **Code Docs Demo - Shop**. Existing workspace projects are preserved. The
-PHP example uses reflection over its three trusted classes; the TS example uses
-the existing CodeIntel extractor and its own TypeScript compiler.
+The script creates `~/workspace/codedocs-demo/php-shop`, `ts-shop` and `java-shop`,
+registers their Git repositories and documentation sets, and imports real extractor
+output into **Code Docs Demo - Shop**. Existing workspace projects are preserved.
+The PHP example uses reflection over its three trusted classes; the TS example uses
+the existing CodeIntel extractor and its own TypeScript compiler; the Java example
+(orders, a repository, a service and its implementation) uses CodeIntel's JSON
+doclet, so it shows exactly what the Java pipeline publishes.
 
 To capture a second version with documented checkout discounts:
 
@@ -125,7 +140,8 @@ For subsequent changes, edit the workspace projects, commit them, and run
 `refresh.sh` again. The script refuses uncommitted changes so documentation
 corresponds to the recorded Git revision.
 
-Paths are configurable with `CODEDOCS_DEMO_ROOT` and `CODEINTEL_TS_EXTRACTOR`.
+Paths are configurable with `CODEDOCS_DEMO_ROOT`, `CODEINTEL_TS_EXTRACTOR` and
+`CODEINTEL_JAVADOC_DOCLET`.
 See the [demo instructions](https://github.com/divengine/studio/tree/main/scripts/codedocs-demo)
 for requirements, generated files, MCP reads and screenshot capture.
 
