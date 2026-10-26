@@ -19,7 +19,7 @@ flowchart LR
 | Thing | Version | Notes |
 |---|---|---|
 | PHP | **8.4** | With the usual Drupal extensions: `pdo_pgsql`, `gd`, `xml`, `mbstring`, `curl`, `zip`, `opcache`. |
-| PostgreSQL | 14 or newer (16 tested) | Needs the `pg_trgm` extension. |
+| PostgreSQL | **16** or newer | The minimum Drupal 11.4 accepts; older servers are refused before anything is installed. Needs the `pg_trgm` extension. |
 | Composer | 2.x | To download Drupal core and the libraries. |
 | A web server | Caddy, nginx or Apache | Anything that can talk to PHP-FPM. |
 | Git | any | To clone the repository, and for [Code Source](Code-Source) to read your code. |
