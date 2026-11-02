@@ -103,6 +103,7 @@ like any database, and extend it with the huge Drupal ecosystem.
 
 Honesty helps: Studio doesn't replace your issue tracker, your CI pipeline or your source code
 host. It sits *next to* them and keeps the knowledge that those tools are bad at keeping. The
-[AI assistant connection](Connecting-AI-Assistants) is read-only on purpose.
+[AI assistant connection](Connecting-AI-Assistants) reads by default; people you trust can
+let their assistant draft records, but approving always stays with people.
 
 Ready to try it? Head over to **[Installation](Installation)**.

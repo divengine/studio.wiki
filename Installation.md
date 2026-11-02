@@ -125,7 +125,8 @@ Go to **Manage → Reports → Status report** (`/admin/reports/status`). Look f
 
 ## Optional extras
 
-- **AI assistants:** expose Studio read-only to Claude Code and other MCP clients.
+- **AI assistants:** connect Claude Code and other MCP clients to Studio: reading by default,
+  scoped drafting for MCP writers, never approving.
   See [Connecting AI assistants](Connecting-AI-Assistants).
 - **Running the test suite:** copy `phpunit.xml.dist` to `phpunit.xml`, set `SIMPLETEST_DB`, then
   `vendor/bin/phpunit -c phpunit.xml web/modules/custom`.
