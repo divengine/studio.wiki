@@ -56,14 +56,15 @@ flowchart LR
 
 ## Re-applying the recipe
 
-After updating Studio, you can re-apply the site recipe to pick up new default configuration
-without losing your changes:
+After updating Studio, re-apply the **base** recipe to pick up new default configuration:
 
 ```bash
-vendor/bin/drush recipe $PWD/recipes/divengine_studio
+vendor/bin/drush recipe $PWD/recipes/divengine_studio_base
 ```
 
-It's non-strict: configuration you customised stays as it is.
+Configuration you added stays as it is. A few values the recipe defines are set again: the front
+page, the default and administration themes, and the editor buttons and filters of Basic and Full
+HTML. Use `divengine_studio_base`, not `divengine_studio`: the latter is only for new sites.
 
 ## Backups
 

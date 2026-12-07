@@ -13,6 +13,11 @@ Two notations come out of the box:
 
 Everything runs in your browser. No diagram ever leaves your server to be rendered somewhere else.
 
+> 🧩 The two engines are not part of Studio: your administrator installs them with
+> `php scripts/install-engines.php` (see [Installation](Installation)). Without an engine you can
+> still see every saved diagram, but you can't edit that notation or render new previews; the
+> editor tells you so, and the status report says how to fix it.
+
 ## BPMN: drawing processes
 
 ![A BPMN diagram](images/screens/diagram-bpmn.png)

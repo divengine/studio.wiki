@@ -1,7 +1,7 @@
 # Installation
 
-Good news first: Studio is a regular Drupal 11 site packaged as a **recipe**, so installing it is
-mostly "get the code, point it at a database, run one command". This page walks you through it on
+Good news first: Studio is a regular Drupal 11 site with its own **installation profile**, so
+installing it is mostly "get the code, point it at a database, run the installer". This page walks you through it on
 a Linux machine. Coffee recommended, but it shouldn't take long. ☕
 
 ```mermaid
@@ -9,7 +9,7 @@ flowchart LR
     A[1. Check<br/>requirements] --> B[2. Get the code<br/>+ composer install]
     B --> C[3. Create the<br/>database]
     C --> D[4. Prepare<br/>settings.php]
-    D --> E[5. Run the<br/>recipe]
+    D --> E[5. Run the<br/>installer]
     E --> F[6. Point your<br/>web server]
     F --> G((🎉 Log in))
 ```
@@ -39,6 +39,18 @@ The repository only contains Divengine's own code (the `divengine_*` modules, th
 recipes). `composer install` downloads Drupal core, the contributed modules and everything else
 into `web/` and `vendor/`.
 
+Going to draw **UML or BPMN diagrams**? Their engines (PlantUML and bpmn-js) are not part of
+Studio and are installed separately, under their own licenses:
+
+```bash
+php scripts/install-engines.php
+```
+
+The script downloads the exact versions Studio was tested with and refuses any file that doesn't
+match its published checksum. Without it everything else works, and the status report tells you
+the engines are missing. Details, offline installation and the license notes are in
+[docs/engines.md](https://github.com/divengine/studio/blob/main/docs/engines.md).
+
 ## 3. Create the database
 
 ```bash
@@ -64,23 +76,39 @@ echo "\$settings['file_private_path'] = '../private/files';" >> web/sites/defaul
 
 The `private/` folder sits next to `web/`, outside the public web root. Good.
 
-## 5. Run the recipe
+## 5. Run the installer
 
-This is the magic step. It installs Drupal with the Standard profile, every Studio module, the
-Studio theme, the Gin admin theme, the default configuration (artifact types, lifecycles, trace
-types, process definitions, QA settings) and the user roles.
+This is the magic step. It installs Drupal, every Studio module, the Studio theme, the Gin admin
+theme, the default configuration (artifact types, lifecycles, trace types, process definitions,
+QA settings) and the user roles.
+
+**In the browser:** set up the web server (step 6) and open `https://studio.example.com/core/install.php`.
+The **Divengine Studio** distribution is selected automatically. You'll pick the language, enter
+the database, choose optional integrations (**MCP integration** is unchecked by default) and
+create the administrator account.
+
+**Or from the command line:**
 
 ```bash
-vendor/bin/drush site:install recipes/divengine_studio \
+vendor/bin/drush site:install divengine_studio_installer \
   --db-url=pgsql://studio:choose-a-good-one@localhost/studio \
-  --account-name=admin --account-pass='another-good-one' \
+  --account-name=admin --account-mail=you@example.com \
   --site-name='Divengine Studio'
+# add divengine_studio_installer_integrations_form.mcp=1 to include the MCP integration
 ```
 
-It takes a minute or two. When it says `Installation complete`, you have a working Studio.
+It takes a minute or two. When it finishes, you have a working Studio.
 
-> Already have a Drupal 11 site? You can apply the recipe on top of it instead:
-> `vendor/bin/drush recipe $PWD/recipes/divengine_studio`. Your existing configuration is kept.
+> **Already have a Drupal 11 site?** Apply the *base* recipe on top of it:
+>
+> ```bash
+> vendor/bin/drush recipe $PWD/recipes/divengine_studio_base
+> ```
+>
+> It needs what Drupal's Standard profile provides (the Basic and Full HTML formats and the
+> Content editor role). Don't apply `recipes/divengine_studio` to an existing site: that one is
+> for new sites only, and Drupal refuses to apply it over a site installed with another Drupal
+> release.
 
 ## 6. Point your web server at `web/`
 
@@ -96,9 +124,20 @@ day to day):
 }
 ```
 
-For nginx or Apache, follow the
-[standard Drupal hosting guides](https://www.drupal.org/docs/getting-started/installing-drupal):
-nothing special is needed.
+That's enough for a first local try. For a real server, Caddy and nginx don't read Drupal's
+`.htaccess` files, so they need a few rules to keep `settings.php`, configuration files and
+uploads safe: the [Web server security](https://github.com/divengine/studio#web-server-security)
+section of the README has complete examples for Caddy, nginx and Apache.
+
+> 🔒 **After installing, block the installer.** Drupal's security team recommends making
+> `/core/install.php` unreachable on every site. With Caddy:
+>
+> ```caddyfile
+> @installer path_regexp (?i)^/+core/+install\.php
+> respond @installer 404
+> ```
+>
+> The README has the nginx and Apache versions. Then check that `/core/install.php` answers 404.
 
 If you access the site by IP or a custom host name, add it to the trusted hosts at the end of
 `settings.php`:
@@ -122,6 +161,8 @@ Go to **Manage → Reports → Status report** (`/admin/reports/status`). Look f
 
 - **QA evidence storage: Private file system.** If it says *Not configured*, step 4 was skipped.
 - No red errors about the database or file permissions.
+- **Diagram engine: PlantUML browser engine** and **Diagram engine: bpmn-js modeler:** a warning means the diagram engines aren't
+  installed (see step 2). Fine if you don't use UML or BPMN diagrams.
 
 ## Optional extras
 
@@ -136,9 +177,15 @@ Go to **Manage → Reports → Status report** (`/admin/reports/status`). Look f
 ```bash
 git pull
 composer install
+php scripts/install-engines.php            # if you use UML or BPMN diagrams
 vendor/bin/drush updatedb -y
+vendor/bin/drush recipe $PWD/recipes/divengine_studio_base
+vendor/bin/drush recipe $PWD/recipes/divengine_studio_mcp   # if MCP is installed
 vendor/bin/drush cache:rebuild
 ```
+
+Re-applying the base recipe brings in the configuration of new features and keeps what your site
+already has. Read the release notes before updating: they list anything that needs attention.
 
 Something went wrong? The [Troubleshooting & FAQ](Troubleshooting-and-FAQ) page collects the
 usual suspects.

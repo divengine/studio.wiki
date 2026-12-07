@@ -39,6 +39,10 @@ sequenceDiagram
    what you see. People need the **MCP user** role. That's it: steps 2 and 3 are only
    for the token option.
 
+   > 💡 Because the client acts as whoever authorizes it, authorize it with a personal,
+   > everyday account rather than the site administrator. An administrator sees (and, as an
+   > MCP writer, could draft) far more than an assistant usually needs.
+
 2. **Optional: a service account with a token**, for clients that accept headers and for
    scripts:
 
