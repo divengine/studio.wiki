@@ -23,6 +23,7 @@ flowchart LR
 | Composer | 2.x | To download Drupal core and the libraries. |
 | A web server | Caddy, nginx or Apache | Anything that can talk to PHP-FPM. |
 | Git | any | To clone the repository, and for [Code Source](Code-Source) to read your code. |
+| Outgoing e-mail | a working `sendmail` | For password recovery, account e-mails and update notifications. See [Sending e-mail](#sending-e-mail). |
 
 > 🐘 Why PostgreSQL? It's what Studio is developed and tested on. Drupal itself supports MySQL and
 > SQLite too, but stick with PostgreSQL unless you enjoy surprises.
@@ -163,6 +164,22 @@ Go to **Manage → Reports → Status report** (`/admin/reports/status`). Look f
 - No red errors about the database or file permissions.
 - **Diagram engine: PlantUML browser engine** and **Diagram engine: bpmn-js modeler:** a warning means the diagram engines aren't
   installed (see step 2). Fine if you don't use UML or BPMN diagrams.
+
+## Sending e-mail
+
+Studio e-mails people for password recovery, account notifications and, through Drupal's
+Update Manager, available updates. Drupal hands each message to PHP, which runs
+`/usr/sbin/sendmail`. If the server has no `sendmail`, nothing is sent. **Manage → Reports →
+Recent log messages** then fills with *Error sending email*, because the Update Manager tries
+again on every cron run.
+
+- **To send e-mail:** install a relay such as `msmtp` with `msmtp-mta` and point it at your mail
+  provider's SMTP server on port 587. Many cloud providers block port 25. Keep the SMTP password
+  in the relay's configuration file on the server only.
+- **Until e-mail works:** clear the addresses under **Manage → Reports → Available updates →
+  Settings** so that cron stops trying, and check for security advisories with
+  `composer audit`. If someone forgets their password, an administrator can send them a one-time
+  login link with `vendor/bin/drush user:login --name=<username>`.
 
 ## Optional extras
 
